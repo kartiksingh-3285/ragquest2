@@ -1,0 +1,13 @@
+rag_storage/
+uploads/
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+.pytest_cache/
+mwi_dataset-main/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+.DS_Store
